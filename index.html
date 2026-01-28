@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOLD FAB | Luxury Wardrobes</title>
+
+    <style>
+       :root {
+    /* Premium Dark Gold Palette */
+    --dark-gold: #916f1a;
+    --deep-bronze: #4a370a;
+    --soft-gold: #c5a059;
+    --black: #0a0a0a;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    /* This creates a "Vignette" effect - lighter in center, dark at edges */
+    background: radial-gradient(circle, #6e5518 0%, #4a370a 100%);
+    background-attachment: fixed; /* Keeps the background still while scrolling */
+    color: var(--white);
+}
+
+.card {
+    width: 450px; /* Adjusted to be more screen-friendly */
+    background: rgba(10, 10, 10, 0.9); /* Dark obsidian background */
+    border: 1px solid var(--soft-gold); /* Thin gold border */
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card h3 {
+    color: var(--soft-gold);
+}
+        header {
+            background: var(--black);
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        header img {
+            height: 250px; /* bigger logo */
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .hero {
+            height: 500px;
+            background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+                        url("https://images.unsplash.com/photo-1595428774223-ef52624120d2");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--gold);
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: var(--gold);
+            margin-bottom: 50px;
+            font-size: 40px;
+        }
+
+        .grid {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 950px; /* bigger card for portrait */
+            background: rgba(0,0,0,0.8);
+            border: 1px solid var(--gold);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 1250px; /* taller portrait image */
+            object-fit: contain; /* ensures corners are visible */
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-top: 10px;
+            font-size: 20px;
+            color: var(--gold);
+        }
+
+        .cta {
+            background: var(--black);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .cta a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 16px 40px;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .cta a:hover {
+            background: var(--gold);
+            color: var(--black);
+        }
+
+        footer {
+            background: var(--black);
+            color: #aaa;
+            text-align: center;
+            padding: 40px;
+            font-size: 18px;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header img {
+                height: 180px;
+            }
+
+            .card {
+                width: 90%;
+                height: auto;
+            }
+
+            .card img {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <!-- YOUR LOGO -->
+    <img src="logo.png" alt="FOLD FAB Logo">
+
+    <nav>
+        <a href="https://wa.me/917977597745">ENQUIRE NOW</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>FOLD FAB</h1>
+    <p>Designed for your space. Crafted for your life.</p>
+</section>
+
+<section class="section">
+    <h2>Premium Wardrobes</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="wardrobe1.jpg" alt="Wardrobe Sample">
+            <h3>Customized Wardrobe</h3>
+        </div>
+        
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Sliding Systems</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="slider1.jpg" alt="Slider Sample">
+            <h3>Soft Close Sliders</h3>
+        </div>
+      
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Let’s Build Your Dream Wardrobe</h2>
+    <a href="https://wa.me/917977597745">WHATSAPP US</a>
+</section>
+
+<footer>
+    <strong>FOLD FAB</strong><br>
+    Dombivli MIDC Phase II<br>
+    Call: +91 79775 97745
+</footer>
+
+</body>
+</html>
